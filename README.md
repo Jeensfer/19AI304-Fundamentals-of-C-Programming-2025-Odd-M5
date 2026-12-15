@@ -96,6 +96,7 @@ int main()
 ```
 
 ### Output:
+<img width="329" height="266" alt="image" src="https://github.com/user-attachments/assets/8b0d1550-37ee-4367-a930-625ffd045213" />
 
 
 ### Result:
@@ -176,6 +177,7 @@ int main()
 ```
 
 ### Output:
+<img width="460" height="141" alt="image" src="https://github.com/user-attachments/assets/91a73ecb-14a9-47d1-8d94-d754c6abf785" />
 
 
 ### Result:
@@ -261,6 +263,7 @@ int main()
 ```
 
 ### Output:
+<img width="538" height="185" alt="image" src="https://github.com/user-attachments/assets/cdaaea07-a55c-4f2c-b3d4-9e773fd8a7a9" />
 
 
 ### Result:
@@ -359,6 +362,7 @@ int main()
 ```
 
 ### Output:
+<img width="424" height="216" alt="image" src="https://github.com/user-attachments/assets/46b68bd9-dd41-4eae-a9eb-220793d5e4ae" />
 
 
 ### Result:
@@ -437,6 +441,7 @@ void displayArray(int *arr, int size)
 ```
 
 ### Output:
+<img width="340" height="241" alt="image" src="https://github.com/user-attachments/assets/8147f695-873c-4bed-ad25-4f13d88df90c" />
 
 
 ### Result:
